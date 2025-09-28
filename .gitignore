@@ -1,1 +1,8 @@
 *.pyc
+*.md
+OLD/
+docs/
+pycache/
+__pycache__/
+tests/
+.vscode/

@@ -1,1 +1,0 @@
-pyinstaller.exe --onedir .\main.py --icon .\logo.png

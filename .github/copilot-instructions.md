@@ -1,3 +1,4 @@
+
 # AI Agent Instructions for Automotive Tool Suite
 
 This is a multi-tool automotive data analysis suite focused on CAN bus data, DBC files, and vehicle diagnostics. The system processes automotive log files and manages data through a PostgreSQL database.
@@ -49,7 +50,6 @@ def main(file_path):
 - Temporary CSVs cleaned up after database upload
 
 ### Database Tables
-- Tables created in "FcaData" schema
 - Table names derived from input filenames (lowercase, no spaces)
 - Timestamps standardized to PostgreSQL format
 
@@ -62,7 +62,6 @@ def main(file_path):
 - Session management handled by `stored_proc.py`
 
 ### External Tools
-- WeasyPrint/GTK3 for PDF generation
 - PyInstaller for executable building
 - can-utils for CAN log processing
 
